@@ -1,0 +1,582 @@
+[
+  {
+    "name": "BIRDS",
+    "detail": 2,
+    "variation": 3,
+    "colors": [
+      "BLACK",
+      "GREEN",
+      "BROWN"
+    ],
+    "price": "₹ 699",
+    "section": "02",
+    "code": "LL-01",
+    "variant_assets": [
+      "assets/variants-webp/birds_black.webp",
+      "assets/variants-webp/birds_green.webp",
+      "assets/variants-webp/birds_brown.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/birds_black.webp"
+      ],
+      [
+        "assets/variants-webp/birds_green.webp"
+      ],
+      [
+        "assets/variants-webp/birds_brown.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#141413",
+      "#18361B",
+      "#55301B"
+    ],
+    "source_slide": 2,
+    "card_image": "assets/slides/02.png",
+    "detail_image": "assets/slides/02.png",
+    "detail_images": [
+      "assets/slides/02.png"
+    ]
+  },
+  {
+    "name": "CAFFEINE",
+    "detail": 4,
+    "variation": 5,
+    "colors": [
+      "BLACK",
+      "GREEN"
+    ],
+    "price": "₹ 599",
+    "section": "01",
+    "code": "LL-02",
+    "variant_assets": [
+      "assets/variants-webp/caffeine_black.webp",
+      "assets/variants-webp/caffeine_green.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/caffeine_black.webp"
+      ],
+      [
+        "assets/variants-webp/caffeine_green.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#131313",
+      "#1C3E1E"
+    ],
+    "source_slide": 4,
+    "card_image": "assets/slides/04.png",
+    "detail_image": "assets/slides/04.png",
+    "detail_images": [
+      "assets/slides/04.png"
+    ]
+  },
+  {
+    "name": "EMPLOYEE OF THE MONTH",
+    "detail": 6,
+    "variation": 7,
+    "colors": [
+      "BEIGE"
+    ],
+    "price": "₹ 599",
+    "section": "04",
+    "code": "LL-03",
+    "variant_assets": [
+      "assets/variants-webp/employee-of-the-month_beige.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/employee-of-the-month_beige.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#EEE2C6"
+    ],
+    "source_slide": 6,
+    "card_image": "assets/slides/06.png",
+    "detail_image": "assets/slides/06.png",
+    "detail_images": [
+      "assets/slides/06.png"
+    ]
+  },
+  {
+    "name": "ASCEND",
+    "detail": 8,
+    "variation": 9,
+    "colors": [
+      "BLACK",
+      "WHITE",
+      "RED"
+    ],
+    "price": "₹ 499",
+    "section": "03",
+    "code": "LL-04",
+    "variant_assets": [
+      "assets/variants-webp/ascend_black.webp",
+      "assets/variants-webp/ascend_white.webp",
+      "assets/variants-webp/ascend_red.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/ascend_black.webp"
+      ],
+      [
+        "assets/variants-webp/ascend_white.webp"
+      ],
+      [
+        "assets/variants-webp/ascend_red.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#111211",
+      "#E9E1DE",
+      "#A31B1C"
+    ],
+    "source_slide": 8,
+    "card_image": "assets/slides/08.png",
+    "detail_image": "assets/slides/08.png",
+    "detail_images": [
+      "assets/slides/08.png"
+    ]
+  },
+  {
+    "name": "BULL",
+    "detail": 10,
+    "variation": 11,
+    "colors": [
+      "RED"
+    ],
+    "price": "₹ 499",
+    "section": "02",
+    "code": "LL-05",
+    "variant_assets": [
+      "assets/variants-webp/bull_red.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/bull_red.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#A31B1C"
+    ],
+    "source_slide": 10,
+    "card_image": "assets/slides/10.png",
+    "detail_image": "assets/slides/10.png",
+    "detail_images": [
+      "assets/slides/10.png"
+    ]
+  },
+  {
+    "name": "MOMENT OF PEACE",
+    "detail": 12,
+    "variation": 13,
+    "colors": [
+      "BLACK",
+      "WHITE",
+      "BROWN"
+    ],
+    "price": "₹ 499",
+    "section": "03",
+    "code": "LL-06",
+    "variant_assets": [
+      "assets/variants-webp/moment-of-peace_black.webp",
+      "assets/variants-webp/moment-of-peace_white.webp",
+      "assets/variants-webp/moment-of-peace_brown.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/moment-of-peace_black.webp"
+      ],
+      [
+        "assets/variants-webp/moment-of-peace_white.webp"
+      ],
+      [
+        "assets/variants-webp/moment-of-peace_brown.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#131313",
+      "#E4D9D7",
+      "#643B25"
+    ],
+    "source_slide": 12,
+    "card_image": "assets/slides/12.png",
+    "detail_image": "assets/slides/12.png",
+    "detail_images": [
+      "assets/slides/12.png"
+    ]
+  },
+  {
+    "name": "MONDAY",
+    "detail": 14,
+    "variation": 15,
+    "colors": [
+      "WHITE"
+    ],
+    "price": "₹ 559",
+    "section": "02",
+    "code": "LL-07",
+    "variant_assets": [
+      "assets/variants-webp/monday_white.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/monday_white.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#F0F0F1"
+    ],
+    "source_slide": 14,
+    "card_image": "assets/slides/14.png",
+    "detail_image": "assets/slides/14.png",
+    "detail_images": [
+      "assets/slides/14.png"
+    ]
+  },
+  {
+    "name": "GRIEF",
+    "detail": 16,
+    "variation": 17,
+    "colors": [
+      "WHITE",
+      "BEIGE"
+    ],
+    "price": "₹ 499",
+    "section": "03",
+    "code": "LL-08",
+    "variant_assets": [
+      "assets/variants-webp/grief_white.webp",
+      "assets/variants-webp/grief_beige.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/grief_white.webp"
+      ],
+      [
+        "assets/variants-webp/grief_beige.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#F0F0F1",
+      "#E1D6BD"
+    ],
+    "source_slide": 16,
+    "card_image": "assets/slides/16.png",
+    "detail_image": "assets/slides/16.png",
+    "detail_images": [
+      "assets/slides/16.png"
+    ]
+  },
+  {
+    "name": "MEETING",
+    "detail": 18,
+    "variation": 19,
+    "colors": [
+      "BLACK"
+    ],
+    "price": "₹ 559",
+    "section": "02",
+    "code": "LL-09",
+    "variant_assets": [
+      "assets/variants-webp/meeting_black.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/meeting_black.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#111211"
+    ],
+    "source_slide": 18,
+    "card_image": "assets/slides/18.png",
+    "detail_image": "assets/slides/18.png",
+    "detail_images": [
+      "assets/slides/18.png"
+    ]
+  },
+  {
+    "name": "SUNDARI",
+    "detail": 20,
+    "variation": 21,
+    "colors": [
+      "WHITE",
+      "BLACK"
+    ],
+    "price": "₹ 559",
+    "section": "03",
+    "code": "LL-10",
+    "variant_assets": [
+      "assets/variants-webp/sundari_white.webp",
+      "assets/variants-webp/sundari_black.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/sundari_white.webp"
+      ],
+      [
+        "assets/variants-webp/sundari_black.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#F0F0F1",
+      "#111211"
+    ],
+    "source_slide": 20,
+    "card_image": "assets/slides/20.png",
+    "detail_image": "assets/slides/20.png",
+    "detail_images": [
+      "assets/slides/20.png"
+    ]
+  },
+  {
+    "name": "DOLPHIN",
+    "detail": 22,
+    "variation": 23,
+    "colors": [
+      "LAVENDER"
+    ],
+    "price": "₹ 599",
+    "section": "02",
+    "code": "LL-11",
+    "variant_assets": [
+      "assets/variants-webp/dolphin_lavender.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/dolphin_lavender.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#614494"
+    ],
+    "source_slide": 22,
+    "card_image": "assets/slides/22.png",
+    "detail_image": "assets/slides/22.png",
+    "detail_images": [
+      "assets/slides/22.png"
+    ]
+  },
+  {
+    "name": "VENI VIDI VICI",
+    "detail": 24,
+    "variation": 25,
+    "colors": [
+      "BLACK"
+    ],
+    "price": "₹ 699",
+    "section": "03",
+    "code": "LL-12",
+    "variant_assets": [
+      "assets/variants-webp/veni-vidi-vici_black_front.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/veni-vidi-vici_black_front.webp",
+        "assets/variants-webp/veni-vidi-vici_black_back.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#1D1D1C"
+    ],
+    "source_slide": 24,
+    "card_image": "assets/slides/24.png",
+    "detail_image": "assets/slides/24.png",
+    "detail_images": [
+      "assets/slides/24.png"
+    ]
+  },
+  {
+    "name": "MEET DINO",
+    "detail": 26,
+    "variation": 27,
+    "colors": [
+      "BLACK"
+    ],
+    "price": "₹ 599",
+    "section": "02",
+    "code": "LL-13",
+    "variant_assets": [
+      "assets/variants-webp/meet-dino_black_front.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/meet-dino_black_front.webp",
+        "assets/variants-webp/meet-dino_black_back.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#1D1D1C"
+    ],
+    "source_slide": 26,
+    "card_image": "assets/slides/26.png",
+    "detail_image": "assets/slides/26.png",
+    "detail_images": [
+      "assets/slides/26.png"
+    ]
+  },
+  {
+    "name": "WORK IN PROGRESS",
+    "detail": 28,
+    "variation": 29,
+    "colors": [
+      "WHITE",
+      "BLACK"
+    ],
+    "price": "₹ 499",
+    "section": "03",
+    "code": "LL-14",
+    "variant_assets": [
+      "assets/variants-webp/work-in-progress_white.webp",
+      "assets/variants-webp/work-in-progress_black.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/work-in-progress_white.webp"
+      ],
+      [
+        "assets/variants-webp/work-in-progress_black.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#F0F0F1",
+      "#111211"
+    ],
+    "source_slide": 28,
+    "card_image": "assets/slides/28.png",
+    "detail_image": "assets/slides/28.png",
+    "detail_images": [
+      "assets/slides/28.png"
+    ]
+  },
+  {
+    "name": "DREAM REALITY",
+    "detail": 30,
+    "variation": 31,
+    "colors": [
+      "BLACK",
+      "WHITE"
+    ],
+    "price": "₹ 699",
+    "section": "02",
+    "code": "LL-15",
+    "variant_assets": [
+      "assets/variants-webp/dream-reality_black_back.webp",
+      "assets/variants-webp/dream-reality_white_front.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/dream-reality_black_back.webp"
+      ],
+      [
+        "assets/variants-webp/dream-reality_white_front.webp",
+        "assets/variants-webp/dream-reality_white_back.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#151514",
+      "#E3E2E7"
+    ],
+    "source_slide": 30,
+    "card_image": "assets/slides/30.png",
+    "detail_image": "assets/slides/30.png",
+    "detail_images": [
+      "assets/slides/30.png"
+    ]
+  },
+  {
+    "name": "WAVE OFF KANAGAWA",
+    "detail": 32,
+    "variation": 33,
+    "colors": [
+      "WHITE",
+      "BEIGE"
+    ],
+    "price": "₹ 699",
+    "section": "03",
+    "code": "LL-16",
+    "variant_assets": [
+      "assets/variants-webp/wave-off-kanagawa_white_front.webp",
+      "assets/variants-webp/wave-off-kanagawa_beige_back.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/wave-off-kanagawa_white_front.webp"
+      ],
+      [
+        "assets/variants-webp/wave-off-kanagawa_beige_back.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#F0F0F1",
+      "#E1D6BC"
+    ],
+    "source_slide": 32,
+    "card_image": "assets/slides/32.png",
+    "detail_image": "assets/slides/32.png",
+    "detail_images": [
+      "assets/slides/32.png"
+    ]
+  },
+  {
+    "name": "SPIDY",
+    "detail": 34,
+    "variation": 35,
+    "colors": [
+      "RED"
+    ],
+    "price": "₹ 499",
+    "section": "02",
+    "code": "LL-17",
+    "variant_assets": [
+      "assets/variants-webp/spidy_red.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/spidy_red.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#A31B1C"
+    ],
+    "source_slide": 34,
+    "card_image": "assets/slides/34.png",
+    "detail_image": "assets/slides/34.png",
+    "detail_images": [
+      "assets/slides/34.png"
+    ]
+  },
+  {
+    "name": "HOPE",
+    "detail": 36,
+    "variation": 37,
+    "colors": [
+      "NAVY BLUE"
+    ],
+    "price": "₹ 699",
+    "section": "03",
+    "code": "LL-18",
+    "variant_assets": [
+      "assets/variants-webp/hope_navy-blue_front.webp"
+    ],
+    "variant_gallery_assets": [
+      [
+        "assets/variants-webp/hope_navy-blue_front.webp",
+        "assets/variants-webp/hope_navy-blue_back.webp"
+      ]
+    ],
+    "swatch_colors": [
+      "#141825"
+    ],
+    "source_slide": 36,
+    "card_image": "assets/slides/36.png",
+    "detail_image": "assets/slides/36.png",
+    "detail_images": [
+      "assets/slides/36.png"
+    ]
+  }
+]
